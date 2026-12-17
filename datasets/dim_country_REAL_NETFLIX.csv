@@ -1,0 +1,123 @@
+CountryKey,Country,TitleAssociationCount,Region,Continent
+C001,United States,3690,North America,North America
+C002,India,1046,Asia,Asia
+C003,United Kingdom,806,Europe,Europe
+C004,Canada,445,North America,North America
+C005,France,393,Europe,Europe
+C006,Japan,318,Asia,Asia
+C007,Spain,232,Europe,Europe
+C008,South Korea,231,Asia,Asia
+C009,Germany,226,Europe,Europe
+C010,Mexico,169,North America,North America
+C011,China,162,Asia,Asia
+C012,Australia,160,Oceania,Oceania
+C013,Egypt,117,Africa,Africa
+C014,Turkey,113,Asia,Asia
+C015,Hong Kong,105,Asia,Asia
+C016,Nigeria,103,Africa,Africa
+C017,Italy,100,Europe,Europe
+C018,Brazil,97,South America,South America
+C019,Argentina,91,South America,South America
+C020,Belgium,90,Europe,Europe
+C021,Indonesia,90,Asia,Asia
+C022,Taiwan,89,Asia,Asia
+C023,Philippines,83,Asia,Asia
+C024,Thailand,70,Asia,Asia
+C025,South Africa,62,Africa,Africa
+C026,Colombia,52,South America,South America
+C027,Netherlands,50,Europe,Europe
+C028,Denmark,48,Europe,Europe
+C029,Ireland,46,Europe,Europe
+C030,Sweden,42,Europe,Europe
+C031,Poland,41,Europe,Europe
+C032,Singapore,41,Asia,Asia
+C033,United Arab Emirates,37,Asia,Asia
+C034,New Zealand,33,Oceania,Oceania
+C035,Lebanon,31,Other,Other
+C036,Israel,30,Asia,Asia
+C037,Norway,30,Europe,Europe
+C038,Chile,29,South America,South America
+C039,Russia,27,Europe,Europe
+C040,Malaysia,26,Asia,Asia
+C041,Pakistan,24,Asia,Asia
+C042,Czech Republic,22,Europe,Europe
+C043,Switzerland,19,Europe,Europe
+C044,Romania,14,Europe,Europe
+C045,Uruguay,14,South America,South America
+C046,Saudi Arabia,13,Asia,Asia
+C047,Austria,12,Europe,Europe
+C048,Luxembourg,12,Other,Other
+C049,Finland,11,Europe,Europe
+C050,Greece,11,Europe,Europe
+C051,Hungary,11,Europe,Europe
+C052,Iceland,11,Europe,Europe
+C053,Bulgaria,10,Europe,Europe
+C054,Peru,10,South America,South America
+C055,Qatar,10,Asia,Asia
+C056,Jordan,9,Other,Other
+C057,Kuwait,8,Asia,Asia
+C058,Serbia,7,Europe,Europe
+C059,Vietnam,7,Asia,Asia
+C060,Cambodia,6,Other,Other
+C061,Kenya,6,Africa,Africa
+C062,Morocco,6,Africa,Africa
+C063,Portugal,6,Europe,Europe
+C064,Ghana,5,Africa,Africa
+C065,West Germany,5,Other,Other
+C066,Bangladesh,4,Asia,Asia
+C067,Croatia,4,Europe,Europe
+C068,Iran,4,Asia,Asia
+C069,Venezuela,4,South America,South America
+C070,Algeria,3,Africa,Africa
+C071,Malta,3,Other,Other
+C072,Senegal,3,Other,Other
+C073,Slovenia,3,Other,Other
+C074,Soviet Union,3,Other,Other
+C075,Syria,3,Other,Other
+C076,Ukraine,3,Europe,Europe
+C077,Zimbabwe,3,Other,Other
+C078,Cayman Islands,2,Other,Other
+C079,Georgia,2,Other,Other
+C080,Guatemala,2,Other,Other
+C081,Iraq,2,Asia,Asia
+C082,Mauritius,2,Other,Other
+C083,Namibia,2,Other,Other
+C084,Nepal,2,Asia,Asia
+C085,Afghanistan,1,Other,Other
+C086,Albania,1,Other,Other
+C087,Angola,1,Other,Other
+C088,Armenia,1,Other,Other
+C089,Azerbaijan,1,Other,Other
+C090,Bahamas,1,Other,Other
+C091,Belarus,1,Other,Other
+C092,Bermuda,1,Other,Other
+C093,Botswana,1,Other,Other
+C094,Burkina Faso,1,Other,Other
+C095,Cameroon,1,Other,Other
+C096,Cuba,1,Other,Other
+C097,Cyprus,1,Other,Other
+C098,Dominican Republic,1,Other,Other
+C099,East Germany,1,Other,Other
+C100,Ecuador,1,South America,South America
+C101,Ethiopia,1,Other,Other
+C102,Jamaica,1,Other,Other
+C103,Kazakhstan,1,Other,Other
+C104,Latvia,1,Other,Other
+C105,Liechtenstein,1,Other,Other
+C106,Lithuania,1,Other,Other
+C107,Malawi,1,Other,Other
+C108,Mongolia,1,Other,Other
+C109,Montenegro,1,Other,Other
+C110,Mozambique,1,Other,Other
+C111,Nicaragua,1,Other,Other
+C112,Palestine,1,Other,Other
+C113,Panama,1,Other,Other
+C114,Paraguay,1,South America,South America
+C115,Puerto Rico,1,Other,Other
+C116,Samoa,1,Other,Other
+C117,Slovakia,1,Other,Other
+C118,Somalia,1,Other,Other
+C119,Sri Lanka,1,Asia,Asia
+C120,Sudan,1,Other,Other
+C121,Uganda,1,Other,Other
+C122,Vatican City,1,Other,Other
